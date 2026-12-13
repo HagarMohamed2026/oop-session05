@@ -1,0 +1,16 @@
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.exe
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.deps.json
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.runtimeconfig.json
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.runtimeconfig.dev.json
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.dll
+D:\AssBackEnd\Ass9\Ass9\bin\Debug\net10.0\Ass9.pdb
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.GeneratedMSBuildEditorConfig.editorconfig
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.AssemblyInfoInputs.cache
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.AssemblyInfo.cs
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.csproj.CoreCompileInputs.cache
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.dll
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\refint\Ass9.dll
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.pdb
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.genruntimeconfig.cache
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\ref\Ass9.dll
+D:\AssBackEnd\Ass9\Ass9\obj\Debug\net10.0\Ass9.csproj.Up2Date
